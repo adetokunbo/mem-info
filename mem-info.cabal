@@ -92,7 +92,7 @@ test-suite test
     , hashable
     , hspec
     , mem-info
-    , optparse-applicative  >=0.18.1 && <0.19
+    , optparse-applicative  >=0.18.1 && <0.20
     , QuickCheck
     , text
     , temporary             >= 1.2 && < 1.4

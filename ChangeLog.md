@@ -2,6 +2,10 @@
 
 `mem-info` uses [PVP Versioning][1].
 
+## 0.4.2.1 -- 2026-12-19
+
+- Relax the upper bound on the optparse-applicative dependency (test deps)
+
 ## 0.4.2.0 -- 2026-02-11
 
 - Add the function `selfId` to System.MemInfo to allow the current process
